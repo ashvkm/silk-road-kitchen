@@ -15,9 +15,15 @@ export default function RootLayout() {
         name="(tabs)"
         options={{ headerShown: false }}
       />
+
       <Stack.Screen
         name="book-table"
         options={{ title: 'Book a table' }}
+      />
+
+      <Stack.Screen
+        name="dish/[id]"
+        options={{ title: 'Dish Details' }}
       />
     </Stack>
   );
