@@ -23,7 +23,7 @@ export const menuItems: MenuItem[] = [
     name: 'Plov',
     category: 'Main dishes',
     price: 35000,
-    prepTime: 40,
+    prepTime: 60,
     description: 'Traditional Uzbek rice dish with tender lamb and carrots.',
     ingredients: 'Rice, lamb, carrots, onions, oil, spices',
     image: require('../../assets/images/plov.jpeg'),

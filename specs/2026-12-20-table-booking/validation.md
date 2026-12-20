@@ -1,8 +1,8 @@
 # Validation
 
-- [ ] Date selection works.
-- [ ] Time selection works.
-- [ ] Guest selection works.
-- [ ] Availability check works.
-- [ ] Past times are rejected.
-- [ ] TypeScript check passes.
+- [x] Date selection works.
+- [x] Time selection works.
+- [x] Guest selection works.
+- [x] Availability check works.
+- [x] Past times are rejected.
+- [x] TypeScript check passes.
